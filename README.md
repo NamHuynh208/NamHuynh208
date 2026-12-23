@@ -7,6 +7,7 @@ I build web apps and AI tools and run them on my own servers. Most of them are l
 | Project | What it does | Built with |
 |---|---|---|
 | [TikTokDance hub](https://github.com/NamHuynh208/tiktokdance-hub) ([try it](https://namhuynh208.github.io/tiktokdance-hub/)) | Learn a dance in front of a webcam and get your moves scored | JavaScript, MediaPipe |
+| [OpenCode Web](https://github.com/NamHuynh208/opencode-web) ([live, invite only](https://opencode.namprojects.site)) | The opencode coding agent rebuilt for the browser: it edits files in a folder on your computer with nothing to install | JavaScript, Node.js |
 | [Studeal](https://github.com/NamHuynh208/Studeal_E-commerce-page-for-HCMC-undergraduate) ([try it](https://studeal.namprojects.site)) | Second-hand marketplace for students, with escrow payments and an AI shopping assistant | JavaScript |
 | [Agenty Mobile](https://github.com/NamHuynh208/agenty-mobile) ([try it](https://agenty.namprojects.site)) | AI assistant for iPhone that edits Word, Excel, PowerPoint and PDF files on the device | JavaScript, PWA |
 | [Chess tournament manager](https://github.com/NamHuynh208/offline-chess_tournament-manager) | Arbiters enter results on a phone and a projector shows them live | TypeScript |
