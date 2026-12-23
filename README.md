@@ -1,0 +1,19 @@
+# Hi, I'm Nam
+
+I build web apps and AI tools and run them on my own servers. Most of them are live at [namprojects.site](https://namprojects.site).
+
+## Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [TikTokDance hub](https://github.com/NamHuynh208/tiktokdance-hub) ([try it](https://namhuynh208.github.io/tiktokdance-hub/)) | Learn a dance in front of a webcam and get your moves scored | JavaScript, MediaPipe |
+| [Studeal](https://github.com/NamHuynh208/Studeal_E-commerce-page-for-HCMC-undergraduate) ([try it](https://studeal.namprojects.site)) | Second-hand marketplace for students, with escrow payments and an AI shopping assistant | JavaScript |
+| [Agenty Mobile](https://github.com/NamHuynh208/agenty-mobile) ([try it](https://agenty.namprojects.site)) | AI assistant for iPhone that edits Word, Excel, PowerPoint and PDF files on the device | JavaScript, PWA |
+| [Chess tournament manager](https://github.com/NamHuynh208/offline-chess_tournament-manager) | Arbiters enter results on a phone and a projector shows them live | TypeScript |
+| [Club fund management](https://github.com/NamHuynh208/Managing-fund-collections-with-Casso) | A VietQR code for each member, with bank transfers matched automatically | Django, React |
+| [Autobot](https://github.com/NamHuynh208/NamHuynh_autobot) | Turns Discord and Messenger chats into scheduled AI digests | FastAPI, Docker |
+| [Qwen3-8B on the Intel NPU](https://github.com/NamHuynh208/qwen3-8b-intel-npu-32k) | Runs a local language model with 32K context on a laptop's NPU | Python, OpenVINO |
+
+## Open source
+
+I contribute to [iphone-control](https://github.com/Derrors/iphone-control), a Rust tool that controls iPhones from a computer: [Windows 11 support](https://github.com/Derrors/iphone-control/pull/428) and [a fix for its updater](https://github.com/Derrors/iphone-control/pull/424).
