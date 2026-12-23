@@ -10,7 +10,7 @@ I build web apps and AI tools and run them on my own servers. Most of them are l
 | [Studeal](https://github.com/NamHuynh208/Studeal_E-commerce-page-for-HCMC-undergraduate) ([try it](https://studeal.namprojects.site)) | Second-hand marketplace for students, with escrow payments and an AI shopping assistant | JavaScript |
 | [Agenty Mobile](https://github.com/NamHuynh208/agenty-mobile) ([try it](https://agenty.namprojects.site)) | AI assistant for iPhone that edits Word, Excel, PowerPoint and PDF files on the device | JavaScript, PWA |
 | [Chess tournament manager](https://github.com/NamHuynh208/offline-chess_tournament-manager) | Arbiters enter results on a phone and a projector shows them live | TypeScript |
-| [Club fund management](https://github.com/NamHuynh208/Managing-fund-collections-with-Casso) | A VietQR code for each member, with bank transfers matched automatically | Django, React |
+| [Club fund management](https://github.com/NamHuynh208/club-fund-management) | A VietQR code for each member, with bank transfers matched automatically | Django, React |
 | [Autobot](https://github.com/NamHuynh208/NamHuynh_autobot) | Turns Discord and Messenger chats into scheduled AI digests | FastAPI, Docker |
 | [Qwen3-8B on the Intel NPU](https://github.com/NamHuynh208/qwen3-8b-intel-npu-32k) | Runs a local language model with 32K context on a laptop's NPU | Python, OpenVINO |
 
