@@ -75,23 +75,8 @@ Each project in the grid has a demo that opens right away, no sign-up needed. Mo
 
 ## Open source
 
-I contribute to [iphone-control](https://github.com/Derrors/iphone-control), a Rust tool that controls iPhones from a computer. My Windows 11 support is merged.
+I made [iphone-control](https://github.com/Derrors/iphone-control), a Rust tool that lets AI agents control a real iPhone, [run on Windows 11](https://github.com/Derrors/iphone-control/pull/428). It worked only on Linux and macOS before.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Derrors/iphone-control/pull/428"><img src="img/pr-windows.webp" alt="Merged pull request: Windows 11 support" width="100%"></a>
-<h3>Windows 11 support</h3>
-<p>The tool ran only on Linux and macOS. Now it also runs on Windows 11 when built from source.</p>
-<p><sub>Rust · 100 files changed</sub></p>
-<p><b><a href="https://github.com/Derrors/iphone-control/pull/428">Pull request</a></b></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Derrors/iphone-control"><img src="img/iphone-control.webp" alt="A Windows 11 PC opens the Clock app on an iPhone, taps the Timer tab and takes a screenshot" width="100%"></a>
-<h3>What it does</h3>
-<p>A program or an AI agent on the PC opens apps, taps, types and sees the screen of a real iPhone.</p>
-<p><sub>Screen captured from my iPhone on Windows 11</sub></p>
-<p><b><a href="https://github.com/Derrors/iphone-control">iphone-control</a></b></p>
-</td>
-</tr>
-</table>
+https://github.com/user-attachments/assets/c30c1eff-f016-4837-b8bc-9b90bc41b01a
+
+<sub>Demo by [Derrors](https://github.com/Derrors), the author of iphone-control, recorded on Linux.</sub>
