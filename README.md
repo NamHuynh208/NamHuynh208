@@ -76,11 +76,11 @@ The HCMUS Chess Club runs on a shared system built by several members. I built t
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="img/club-fund.webp" alt="Fund dashboard inside the club portal, with sample data" width="100%">
+<a href="https://portal.namprojects.site/demo/fund"><img src="img/club-fund.webp" alt="Fund dashboard inside the club portal, with sample data" width="100%"></a>
 <h3>Fund collection</h3>
 <p>The treasurer opens collection periods and sees who has paid. Bank transfers are matched to the right member automatically.</p>
 <p><sub>Django · React · PostgreSQL</sub></p>
-<p><b><a href="https://github.com/NamHuynh208/club-fund-management">Code of the first version</a></b></p>
+<p><b><a href="https://portal.namprojects.site/demo/fund">Try it</a></b> · <a href="https://github.com/NamHuynh208/club-fund-management">Code of the first version</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://accounts.namprojects.site/demo/login"><img src="img/club-sign-in.webp" alt="Club login page asking for a 6-digit code" width="100%"></a>
