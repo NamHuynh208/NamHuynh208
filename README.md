@@ -75,7 +75,7 @@ Each project in the grid has a demo that opens right away, no sign-up needed. Mo
 
 ## Open source
 
-I made [iphone-control](https://github.com/Derrors/iphone-control), a Rust tool that lets AI agents control a real iPhone, [run on Windows 11](https://github.com/Derrors/iphone-control/pull/428). It worked only on Linux and macOS before.
+I added [Windows 11 support](https://github.com/Derrors/iphone-control/pull/428) to [iphone-control](https://github.com/Derrors/iphone-control), a Rust tool that lets AI agents control a real iPhone. Before that, it ran only on Linux and macOS.
 
 https://github.com/user-attachments/assets/c30c1eff-f016-4837-b8bc-9b90bc41b01a
 
