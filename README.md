@@ -1,20 +1,77 @@
-# Hi, I'm Nam
+<a href="https://namprojects.site"><img src="img/banner.webp" alt="Nam Huynh. I build web apps and AI tools, and run them on my own servers." width="100%"></a>
 
-I build web apps and AI tools and run them on my own servers. Most of them are live at [namprojects.site](https://namprojects.site).
+Each project in the grid has a demo that opens right away, no sign-up needed. More are at [namprojects.site](https://namprojects.site).
 
-## Projects
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ssh.namprojects.site/demo/"><img src="img/vps.webp" alt="VPS manager screenshot" width="100%"></a>
+<h3>VPS manager</h3>
+<p>One page to run all my servers: live stats, containers, services, logs and an SSH terminal.</p>
+<p><sub>React · Node.js · Docker</sub></p>
+<p><b><a href="https://ssh.namprojects.site/demo/">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/vps-manager">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://autobot.namprojects.site/demo"><img src="img/autobot.webp" alt="Autobot screenshot" width="100%"></a>
+<h3>Autobot</h3>
+<p>Turns Discord and Messenger chats into scheduled AI digests.</p>
+<p><sub>FastAPI · Docker</sub></p>
+<p><b><a href="https://autobot.namprojects.site/demo">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/NamHuynh_autobot">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://studeal.namprojects.site/demo/"><img src="img/studeal.webp" alt="Studeal screenshot" width="100%"></a>
+<h3>Studeal</h3>
+<p>Second-hand marketplace for students, with escrow payments and an AI shopping assistant.</p>
+<p><sub>JavaScript</sub></p>
+<p><b><a href="https://studeal.namprojects.site/demo/">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/Studeal_E-commerce-page-for-HCMC-undergraduate">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://agenty.namprojects.site/demo"><img src="img/agenty.webp" alt="Agenty Mobile screenshot" width="100%"></a>
+<h3>Agenty Mobile</h3>
+<p>AI assistant for iPhone that edits Word, Excel, PowerPoint and PDF files on the device.</p>
+<p><sub>JavaScript · PWA</sub></p>
+<p><b><a href="https://agenty.namprojects.site/demo">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/agenty-mobile">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://opencode.namprojects.site/demo"><img src="img/opencode.webp" alt="OpenCode Web screenshot" width="100%"></a>
+<h3>OpenCode Web</h3>
+<p>The opencode coding agent rebuilt for the browser. It edits files in a folder on your computer with nothing to install.</p>
+<p><sub>JavaScript · Node.js</sub></p>
+<p><b><a href="https://opencode.namprojects.site/demo">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/opencode-web">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://uscc-quy.namprojects.site/demo"><img src="img/fund.webp" alt="Club fund management screenshot" width="100%"></a>
+<h3>Club fund management</h3>
+<p>A VietQR code for each member, with bank transfers matched automatically.</p>
+<p><sub>Django · React</sub></p>
+<p><b><a href="https://uscc-quy.namprojects.site/demo">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/club-fund-management">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://giaidau.namprojects.site/demo"><img src="img/chess.webp" alt="Chess tournament manager screenshot" width="100%"></a>
+<h3>Chess tournament manager</h3>
+<p>Arbiters enter results on a phone and a projector shows them live.</p>
+<p><sub>TypeScript · Next.js</sub></p>
+<p><b><a href="https://giaidau.namprojects.site/demo">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/offline-chess_tournament-manager">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://namhuynh208.github.io/tiktokdance-hub/"><img src="img/dance.webp" alt="TikTokDance hub screenshot" width="100%"></a>
+<h3>TikTokDance hub</h3>
+<p>Learn a dance in front of a webcam and get your moves scored.</p>
+<p><sub>JavaScript · MediaPipe</sub></p>
+<p><b><a href="https://namhuynh208.github.io/tiktokdance-hub/">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/tiktokdance-hub">Code</a></p>
+</td>
+</tr>
+</table>
 
-| Project | What it does | Built with |
-|---|---|---|
-| [TikTokDance hub](https://github.com/NamHuynh208/tiktokdance-hub) ([try it](https://namhuynh208.github.io/tiktokdance-hub/)) | Learn a dance in front of a webcam and get your moves scored | JavaScript, MediaPipe |
-| [OpenCode Web](https://github.com/NamHuynh208/opencode-web) ([try it](https://opencode.namprojects.site/demo)) | The opencode coding agent rebuilt for the browser: it edits files in a folder on your computer with nothing to install | JavaScript, Node.js |
-| [VPS manager](https://github.com/NamHuynh208/vps-manager) ([try it](https://ssh.namprojects.site/demo/)) | One page to run all my servers: live stats, containers, services, logs and an SSH terminal | React, Node.js, Docker |
-| [Studeal](https://github.com/NamHuynh208/Studeal_E-commerce-page-for-HCMC-undergraduate) ([try it](https://studeal.namprojects.site/demo/)) | Second-hand marketplace for students, with escrow payments and an AI shopping assistant | JavaScript |
-| [Agenty Mobile](https://github.com/NamHuynh208/agenty-mobile) ([try it](https://agenty.namprojects.site/demo)) | AI assistant for iPhone that edits Word, Excel, PowerPoint and PDF files on the device | JavaScript, PWA |
-| [Chess tournament manager](https://github.com/NamHuynh208/offline-chess_tournament-manager) ([try it](https://giaidau.namprojects.site/demo)) | Arbiters enter results on a phone and a projector shows them live | TypeScript |
-| [Club fund management](https://github.com/NamHuynh208/club-fund-management) ([try it](https://uscc-quy.namprojects.site/demo)) | A VietQR code for each member, with bank transfers matched automatically | Django, React |
-| [Autobot](https://github.com/NamHuynh208/NamHuynh_autobot) ([try it](https://autobot.namprojects.site/demo)) | Turns Discord and Messenger chats into scheduled AI digests | FastAPI, Docker |
-| [Qwen3-8B on the Intel NPU](https://github.com/NamHuynh208/qwen3-8b-intel-npu-32k) | Runs a local language model with 32K context on a laptop's NPU | Python, OpenVINO |
+## Local AI
+
+[**Qwen3-8B on the Intel NPU**](https://github.com/NamHuynh208/qwen3-8b-intel-npu-32k) runs a language model with 32K context on a laptop's NPU. Better quantization cut Vietnamese typos from 26.2 to 0.3 per 1,000 tokens.<br><sub>Python · OpenVINO</sub>
 
 ## Open source
 
