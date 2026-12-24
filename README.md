@@ -83,7 +83,7 @@ The HCMUS Chess Club runs on a shared system built by several members. I built t
 <p><b><a href="https://github.com/NamHuynh208/club-fund-management">Code of the first version</a></b></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://accounts.namprojects.site/demo/login"><img src="img/club-login.webp" alt="Club login page asking for a 6-digit code" width="100%"></a>
+<a href="https://accounts.namprojects.site/demo/login"><img src="img/club-sign-in.webp" alt="Club login page asking for a 6-digit code" width="100%"></a>
 <h3>Login</h3>
 <p>One account for the club's apps. Members sign in with an email link or a 6-digit code, so there are no passwords to keep.</p>
 <p><sub>React Router · TypeScript · Prisma</sub></p>
