@@ -96,7 +96,9 @@ The HCMUS Chess Club runs on a shared system built by several members. I built t
 
 ## Local AI
 
-[**Qwen3-8B on the Intel NPU**](https://github.com/NamHuynh208/qwen3-8b-intel-npu-32k) runs a language model with 32K context on a laptop's NPU. Better quantization cut Vietnamese typos from 26.2 to 0.3 per 1,000 tokens.<br><sub>Python · OpenVINO</sub>
+[**Local LLMs on an Intel laptop**](https://github.com/NamHuynh208/qwen3-8b-intel-npu-32k) runs Qwen3-8B with 32K context on the NPU, and the 35B Qwen4 at 31–36 tokens per second on the integrated GPU. Better quantization cut Vietnamese typos from 26.2 to 0.3 per 1,000 tokens. [All measurements](https://github.com/NamHuynh208/qwen3-8b-intel-npu-32k/blob/main/docs/qwen4-gpu.md)<br><sub>Python · OpenVINO · llama.cpp</sub>
+
+[**My Voice Only**](https://github.com/NamHuynh208/my-voice-only) lets a hands-free assistant ignore the laptop's own speakers and most other voices. In my tests it blocked all 45 speaker-only clips and kept all 45 with someone talking over them.<br><sub>Python · OpenVINO · Windows audio API</sub>
 
 ## Open source
 
