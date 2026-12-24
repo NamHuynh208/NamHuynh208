@@ -1,4 +1,4 @@
-<a href="https://namprojects.site"><img src="img/banner.webp" alt="Nam Huynh. I build web apps and AI tools, and run them on my own servers." width="100%"></a>
+<a href="https://namprojects.site"><img src="img/banner.webp" alt="Nam Huynh. I build web apps and AI tools." width="100%"></a>
 
 Each project in the grid has a demo that opens right away, no sign-up needed. More are at [namprojects.site](https://namprojects.site).
 
