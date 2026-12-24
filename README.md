@@ -1,6 +1,6 @@
 <a href="https://namprojects.site"><img src="img/cover.webp" alt="Nam Huynh. Web app and AI tool builder." width="100%"></a>
 
-Each project in the grid has a demo that opens right away, no sign-up needed. More are at [namprojects.site](https://namprojects.site).
+Studeal and Agenty open the live apps. The other projects have a demo with sample data, no sign-up needed. More are at [namprojects.site](https://namprojects.site).
 
 <table>
 <tr>
@@ -21,18 +21,18 @@ Each project in the grid has a demo that opens right away, no sign-up needed. Mo
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://studeal.namprojects.site/demo/"><img src="img/studeal.webp" alt="Studeal screenshot" width="100%"></a>
+<a href="https://studeal.namprojects.site"><img src="img/studeal.webp" alt="Studeal screenshot" width="100%"></a>
 <h3>Studeal</h3>
 <p>Second-hand marketplace for students, with escrow payments and an AI shopping assistant.</p>
 <p><sub>JavaScript</sub></p>
-<p><b><a href="https://studeal.namprojects.site/demo/">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/Studeal_E-commerce-page-for-HCMC-undergraduate">Code</a></p>
+<p><b><a href="https://studeal.namprojects.site">Open app</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/Studeal_E-commerce-page-for-HCMC-undergraduate">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://agenty.namprojects.site/demo"><img src="img/agenty.webp" alt="Agenty Mobile screenshot" width="100%"></a>
+<a href="https://agenty.namprojects.site"><img src="img/agenty.webp" alt="Agenty Mobile screenshot" width="100%"></a>
 <h3>Agenty Mobile</h3>
 <p>AI assistant for iPhone that edits Word, Excel, PowerPoint and PDF files on the device.</p>
 <p><sub>JavaScript · PWA</sub></p>
-<p><b><a href="https://agenty.namprojects.site/demo">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/agenty-mobile">Code</a></p>
+<p><b><a href="https://agenty.namprojects.site">Open app</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/agenty-mobile">Code</a></p>
 </td>
 </tr>
 <tr>
