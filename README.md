@@ -71,28 +71,24 @@ Each project in the grid has a demo that opens right away, no sign-up needed. Mo
 
 ## Team project
 
-The [HCMUS Chess Club](https://uscc-web.namprojects.site/demo/) runs its website, store, member portal, mail and fund on one system that I build with other club members. I put the apps into one repository and worked mostly on the parts below. The code is private, and the demos use sample data.
+The HCMUS Chess Club has a shared system built by several members. My part is the fund collection.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://portal.namprojects.site/demo/"><img src="img/club-portal.webp" alt="Club portal dashboard" width="100%"></a>
-<h3>Portal and sign-in</h3>
-<p>One account for every club app, sign-in by email link or code, and roles that sync with Discord.</p>
-<p><sub>TypeScript · React Router · Prisma</sub></p>
-<p><b><a href="https://portal.namprojects.site/demo/">Try it</a></b></p>
+<a href="https://uscc-quy.namprojects.site/demo/"><img src="img/fund-member.webp" alt="Member page with a payment QR code" width="100%"></a>
+<h3>For members</h3>
+<p>Each payment has its own VietQR code, ready to scan in a banking app.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://uscc-mail.namprojects.site/demo/"><img src="img/club-mail.webp" alt="Club webmail inbox" width="100%"></a>
-<h3>Club mail</h3>
-<p>Webmail behind the club sign-in, with mail merge that sends personal emails to a list of members.</p>
-<p><sub>PHP · Roundcube</sub></p>
-<p><b><a href="https://uscc-mail.namprojects.site/demo/">Try it</a></b></p>
+<a href="https://uscc-quy.namprojects.site/demo/"><img src="img/fund-treasurer.webp" alt="Treasurer dashboard" width="100%"></a>
+<h3>For the treasurer</h3>
+<p>Bank transfers are matched to the right member automatically.</p>
 </td>
 </tr>
 </table>
 
-I also built the [club fund app](https://uscc-quy.namprojects.site/demo/): a VietQR code for each member, with bank transfers matched automatically.
+<b><a href="https://uscc-quy.namprojects.site/demo/">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/club-fund-management">Code</a> &nbsp;·&nbsp; <sub>Django · React · PostgreSQL</sub>
 
 ## Local AI
 
