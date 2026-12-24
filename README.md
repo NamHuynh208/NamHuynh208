@@ -75,7 +75,7 @@ Each project in the grid has a demo that opens right away, no sign-up needed. Mo
 
 ## Open source
 
-I contribute to [iphone-control](https://github.com/Derrors/iphone-control), a Rust tool that controls iPhones from a computer. Both pull requests are merged.
+I contribute to [iphone-control](https://github.com/Derrors/iphone-control), a Rust tool that controls iPhones from a computer. My Windows 11 support is merged.
 
 <table>
 <tr>
@@ -87,11 +87,11 @@ I contribute to [iphone-control](https://github.com/Derrors/iphone-control), a R
 <p><b><a href="https://github.com/Derrors/iphone-control/pull/428">Pull request</a></b></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Derrors/iphone-control/pull/424"><img src="img/pr-updater.webp" alt="Merged pull request: A fix for its updater" width="100%"></a>
-<h3>A fix for its updater</h3>
-<p>Updating stopped with a 404 error on some installations, because it asked for a file that no release has.</p>
-<p><sub>Rust · 8 files changed</sub></p>
-<p><b><a href="https://github.com/Derrors/iphone-control/pull/424">Pull request</a></b></p>
+<a href="https://github.com/Derrors/iphone-control"><img src="img/iphone-control.webp" alt="A Windows 11 PC opens the Clock app on an iPhone, taps the Timer tab and takes a screenshot" width="100%"></a>
+<h3>What it does</h3>
+<p>A program or an AI agent on the PC opens apps, taps, types and sees the screen of a real iPhone.</p>
+<p><sub>Screen captured from my iPhone on Windows 11</sub></p>
+<p><b><a href="https://github.com/Derrors/iphone-control">iphone-control</a></b></p>
 </td>
 </tr>
 </table>
