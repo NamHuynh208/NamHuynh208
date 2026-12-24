@@ -75,4 +75,23 @@ Each project in the grid has a demo that opens right away, no sign-up needed. Mo
 
 ## Open source
 
-I contribute to [iphone-control](https://github.com/Derrors/iphone-control), a Rust tool that controls iPhones from a computer: [Windows 11 support](https://github.com/Derrors/iphone-control/pull/428) and [a fix for its updater](https://github.com/Derrors/iphone-control/pull/424).
+I contribute to [iphone-control](https://github.com/Derrors/iphone-control), a Rust tool that controls iPhones from a computer. Both pull requests are merged.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Derrors/iphone-control/pull/428"><img src="img/pr-windows.webp" alt="Merged pull request: Windows 11 support" width="100%"></a>
+<h3>Windows 11 support</h3>
+<p>The tool ran only on Linux and macOS. Now it also runs on Windows 11 when built from source.</p>
+<p><sub>Rust · 100 files changed</sub></p>
+<p><b><a href="https://github.com/Derrors/iphone-control/pull/428">Pull request</a></b></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Derrors/iphone-control/pull/424"><img src="img/pr-updater.webp" alt="Merged pull request: A fix for its updater" width="100%"></a>
+<h3>A fix for its updater</h3>
+<p>Updating stopped with a 404 error on some installations, because it asked for a file that no release has.</p>
+<p><sub>Rust · 8 files changed</sub></p>
+<p><b><a href="https://github.com/Derrors/iphone-control/pull/424">Pull request</a></b></p>
+</td>
+</tr>
+</table>
