@@ -44,11 +44,11 @@ Each project in the grid has a demo that opens right away, no sign-up needed. Mo
 <p><b><a href="https://opencode.namprojects.site/demo">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/opencode-web">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://uscc-quy.namprojects.site/demo"><img src="img/fund.webp" alt="Club fund management screenshot" width="100%"></a>
-<h3>Club fund management</h3>
-<p>A VietQR code for each member, with bank transfers matched automatically.</p>
-<p><sub>Django · React</sub></p>
-<p><b><a href="https://uscc-quy.namprojects.site/demo">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/club-fund-management">Code</a></p>
+<a href="https://namprojects.site"><img src="img/homepage.webp" alt="Nam Projects homepage screenshot" width="100%"></a>
+<h3>Nam Projects</h3>
+<p>The homepage for everything I run. Type part of a name to find the app you need.</p>
+<p><sub>HTML · CSS · JavaScript</sub></p>
+<p><b><a href="https://namprojects.site">Visit</a></b></p>
 </td>
 </tr>
 <tr>
@@ -68,6 +68,31 @@ Each project in the grid has a demo that opens right away, no sign-up needed. Mo
 </td>
 </tr>
 </table>
+
+## Team project
+
+The [HCMUS Chess Club](https://uscc-web.namprojects.site/demo/) runs its website, store, member portal, mail and fund on one system that I build with other club members. I put the apps into one repository and worked mostly on the parts below. The code is private, and the demos use sample data.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://portal.namprojects.site/demo/"><img src="img/club-portal.webp" alt="Club portal dashboard" width="100%"></a>
+<h3>Portal and sign-in</h3>
+<p>One account for every club app, sign-in by email link or code, and roles that sync with Discord.</p>
+<p><sub>TypeScript · React Router · Prisma</sub></p>
+<p><b><a href="https://portal.namprojects.site/demo/">Try it</a></b></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://uscc-mail.namprojects.site/demo/"><img src="img/club-mail.webp" alt="Club webmail inbox" width="100%"></a>
+<h3>Club mail</h3>
+<p>Webmail behind the club sign-in, with mail merge that sends personal emails to a list of members.</p>
+<p><sub>PHP · Roundcube</sub></p>
+<p><b><a href="https://uscc-mail.namprojects.site/demo/">Try it</a></b></p>
+</td>
+</tr>
+</table>
+
+I also built the [club fund app](https://uscc-quy.namprojects.site/demo/): a VietQR code for each member, with bank transfers matched automatically.
 
 ## Local AI
 
