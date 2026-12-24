@@ -1,4 +1,4 @@
-<a href="https://namprojects.site"><img src="img/cover.webp" alt="Nam Huynh. Web app and AI tool builder." width="100%"></a>
+<a href="https://namprojects.site"><img src="img/cover-gradient.webp" alt="Nam Huynh. Web app and AI tool builder." width="100%"></a>
 
 Studeal and Agenty open the live apps. The other projects have a demo with sample data, no sign-up needed. More are at [namprojects.site](https://namprojects.site).
 
