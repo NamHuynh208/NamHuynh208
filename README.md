@@ -71,24 +71,28 @@ Each project in the grid has a demo that opens right away, no sign-up needed. Mo
 
 ## Team project
 
-The HCMUS Chess Club has a shared system built by several members. My part is the fund collection.
+The HCMUS Chess Club runs on a shared system built by several members. I built the fund pages and the login, and worked on the database behind them.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://uscc-quy.namprojects.site/demo/"><img src="img/fund-member.webp" alt="Member page with a payment QR code" width="100%"></a>
-<h3>For members</h3>
-<p>Each payment has its own VietQR code, ready to scan in a banking app.</p>
+<img src="img/club-fund.webp" alt="Fund dashboard inside the club portal, with sample data" width="100%">
+<h3>Fund collection</h3>
+<p>The treasurer opens collection periods and sees who has paid. Bank transfers are matched to the right member automatically.</p>
+<p><sub>Django · React · PostgreSQL</sub></p>
+<p><b><a href="https://github.com/NamHuynh208/club-fund-management">Code of the first version</a></b></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://uscc-quy.namprojects.site/demo/"><img src="img/fund-treasurer.webp" alt="Treasurer dashboard" width="100%"></a>
-<h3>For the treasurer</h3>
-<p>Bank transfers are matched to the right member automatically.</p>
+<a href="https://accounts.namprojects.site/demo/login"><img src="img/club-login.webp" alt="Club login page asking for a 6-digit code" width="100%"></a>
+<h3>Login</h3>
+<p>One account for the club's apps. Members sign in with an email link or a 6-digit code, so there are no passwords to keep.</p>
+<p><sub>React Router · TypeScript · Prisma</sub></p>
+<p><b><a href="https://accounts.namprojects.site/demo/login">Try it</a></b></p>
 </td>
 </tr>
 </table>
 
-<b><a href="https://uscc-quy.namprojects.site/demo/">Try it</a></b> &nbsp;·&nbsp; <a href="https://github.com/NamHuynh208/club-fund-management">Code</a> &nbsp;·&nbsp; <sub>Django · React · PostgreSQL</sub>
+**Database:** PostgreSQL tables and migrations for sign-in, member roles and the fund.
 
 ## Local AI
 
