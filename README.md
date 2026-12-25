@@ -1,4 +1,4 @@
-<a href="https://namprojects.site"><img src="img/cover-gradient.webp" alt="Nam Huynh. Web app and AI tool builder." width="100%"></a>
+<a href="https://namprojects.site"><img src="img/cover-blue.webp" alt="Nam Huynh. Web app and AI tool builder." width="100%"></a>
 
 Studeal and Agenty open the live apps. The other projects have a demo with sample data, no sign-up needed. More are at [namprojects.site](https://namprojects.site).
 
@@ -21,7 +21,7 @@ Studeal and Agenty open the live apps. The other projects have a demo with sampl
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://studeal.namprojects.site"><img src="img/studeal.webp" alt="Studeal screenshot" width="100%"></a>
+<a href="https://studeal.namprojects.site"><img src="img/studeal-market.webp" alt="Studeal screenshot" width="100%"></a>
 <h3>Studeal</h3>
 <p>Second-hand marketplace for students, with escrow payments and an AI shopping assistant.</p>
 <p><sub>JavaScript</sub></p>
